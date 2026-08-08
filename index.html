@@ -1,10 +1,147 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e1b4b, #111827);
+      color: white;
+      line-height: 1.6;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(15, 23, 42, .9);
+      backdrop-filter: blur(10px);
+      padding: 14px 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    nav a:hover { color: #a78bfa; }
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero-content { max-width: 750px; }
+    .hero h1 {
+      font-size: clamp(42px, 10vw, 76px);
+      margin-bottom: 15px;
+    }
+    .hero h1 span { color: #a78bfa; }
+    .hero p { font-size: 19px; color: #cbd5e1; margin-bottom: 28px; }
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 30px;
+      background: #7c3aed;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 8px 25px rgba(124,58,237,.35);
+    }
+    section { padding: 70px 20px; }
+    .container { max-width: 950px; margin: auto; }
+    h2 { text-align: center; font-size: 34px; margin-bottom: 35px; }
+    .card {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.2);
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card h3 { color: #c4b5fd; margin-bottom: 10px; }
+    .card p { color: #d1d5db; }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #94a3b8;
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+  </style>
 </head>
 <body>
-    <h1>Hello! Welcome to my website!</h1>
-    <p>This is my first project on GitHub.</p>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Hello! I'm <span>Sonny</span> 👋</h1>
+      <p>Welcome to my personal website. This is my first project hosted with GitHub Pages.</p>
+      <a class="btn" href="#about">Explore My Website</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="card">
+        <h3>Welcome! ❤️</h3>
+        <p>
+          This website is a place where I can share my projects, music,
+          photos, and other things I create.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2>My Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>🎵 Music</h3>
+          <p>My original songs and music projects.</p>
+        </div>
+        <div class="card">
+          <h3>📸 Photos</h3>
+          <p>My favorite photos and creative images.</p>
+        </div>
+        <div class="card">
+          <h3>💻 GitHub</h3>
+          <p>My first website project powered by GitHub Pages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="card" style="text-align:center;">
+        <p>You can add your Facebook, TikTok, YouTube, or other social links here later.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Sonny • Made with ❤️ and GitHub Pages
+  </footer>
+
 </body>
 </html>
